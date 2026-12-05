@@ -121,8 +121,8 @@ Reliability and analytical criteria are kept separate on purpose: a reliable pip
 | --- | --- | --- |
 | Neighbourhood boundaries and demographic variables are openly available for the UAE | Assumption (unverified) | 03, 04 |
 | Building or roof footprints suitable for cool-roof screening are openly available | Assumption (unverified) | 03, 04 |
-| Day vs night LST availability and quality during summer haze and dust | Open question | 02, 03 |
-| Exact summer-season window and compositing rules | Open question | 02, 04 |
+| Day vs night LST availability and quality during summer haze and dust | Open question. Stage 02 chose day primary + conditional night (ADR 0004); coverage to measure | 03 |
+| Exact summer-season window and compositing rules | Compositing rule decided: per-pixel median (ADR 0005). Months open | 04 |
 | Independent reference evidence for A1 (stations, alternative sensor) | Open question | 03, 12 |
 | Spatial unit: administrative neighbourhood vs H3 or grid fallback | Open question | 04 |
 | Laptop resource budget and refresh deadline | Open question | 05, 20 |
@@ -144,3 +144,18 @@ Reliability and analytical criteria are kept separate on purpose: a reliable pip
 | R1–R5 | 05, 06, 09, 16, 17, 18, 20, 21 |
 | A1–A6 | 07, 10, 12, 13, 14, 15, 19, 22 |
 | Non-goals | 07, 22 |
+
+### Measurement traceability (Stage 02)
+
+Indicator definitions live in [measurement-spec.md](measurement-spec.md) (ADRs [0004](decisions/0004-hazard-indicator-family.md)–[0007](decisions/0007-uncertainty-communication.md)).
+
+| Requirement | Measurement-spec indicators |
+| --- | --- |
+| BQ1 Hotspots | H1 day intra-urban anomaly (primary), H2 night anomaly (conditional), H3 hotspot classification |
+| BQ2 Exposure | E1 population exposure |
+| BQ3 Risk ranking and stability | V1 vulnerability index, R1 risk composite, rank-range sensitivity |
+| BQ4 Intervention screening | I1 cooling-intervention screening |
+| BQ5 Coverage and uncertainty | §4 uncertainty and coverage fields, confidence class |
+| A4 | §4 fields on every product |
+| A6 | Cross-cutting rules C2, C3, C13 and §5 cannot-claim statements |
+| Deferred capabilities | M1 ML, T1 trends, W1 heat-wave events (provisional) |

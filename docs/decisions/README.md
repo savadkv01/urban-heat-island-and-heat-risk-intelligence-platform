@@ -15,6 +15,10 @@ This folder holds numbered decision records (ADRs) for material project decision
 | [0001](0001-audience-and-mvp-priorities.md) | Audience and MVP priorities | accepted | 01 | 2026-12-05 |
 | [0002](0002-cadence-and-heat-wave-scope.md) | Cadence and heat-wave scope | accepted | 01 | 2026-12-05 |
 | [0003](0003-acceptance-frameworks-and-non-goals.md) | Acceptance frameworks, decision outputs and non-goals | accepted | 01 | 2026-12-05 |
+| [0004](0004-hazard-indicator-family.md) | Hazard indicator family | accepted | 02 | 2026-12-05 |
+| [0005](0005-composite-and-extreme-semantics.md) | Composite and "extreme" semantics | accepted | 02 | 2026-12-05 |
+| [0006](0006-vulnerability-framework.md) | Vulnerability framework | accepted | 02 | 2026-12-05 |
+| [0007](0007-uncertainty-communication.md) | Uncertainty communication | accepted | 02 | 2026-12-05 |
 
 ## Template
 
